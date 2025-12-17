@@ -1,5 +1,4 @@
 import {  Controller, } from "@nestjs/common";
-import { Categoria } from "../entities/categoria.entity";
 import { CategoriaService } from "../services/categoria.service";
 
 
